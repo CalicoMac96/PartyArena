@@ -1,4 +1,4 @@
-# Party Arena 4.0.0-alpha.1
+# Party Arena 4.0.0-alpha.2
 
 [Apri Party Arena](https://calicomac96.github.io/PartyArena/)
 
